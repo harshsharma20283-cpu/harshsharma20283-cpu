@@ -1,11 +1,8 @@
 
-<p align="center">
-  <img src="art/header-dark[1].png" alt="Harsh Sharma GitHub Banner" width="100%">
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:00C6FF&height=200&section=header&text=Harsh%20Sharma&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Build%20%7C%20Learn%20%7C%20Innovate&descAlignY=60&descSize=18" width="100%" alt="Harsh Sharma header banner" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harshsharma20283-cpu/harshsharma20283-cpu/main/art/header-dark%5B1%5D.png">
+  <img alt="Harsh Sharma GitHub Banner" src="https://raw.githubusercontent.com/harshsharma20283-cpu/harshsharma20283-cpu/main/art/header-dark%5B1%5D.png" width="100%">
+</picture>
 
 ## About Me
 
@@ -27,7 +24,3 @@ const skills = {
     databases: ["MongoDB", "PostgreSQL", "Firebase Firestore"]
 };
 ```
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:7F00FF&height=120&section=footer" width="100%" alt="Harsh Sharma footer banner" />
-</p>
