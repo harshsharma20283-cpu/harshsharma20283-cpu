@@ -6,7 +6,6 @@
 
 ```javascript
 const harsh = {
-    name: "Harsh Sharma",
     role: "Full Stack Developer",
     education: "B.Tech CSE @ SKIT Jaipur",
    
