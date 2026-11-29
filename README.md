@@ -1,6 +1,7 @@
-<h1 align="center">Hi, I'm Harsh 👋</h1>
-
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/header-dark.png">
+  <img alt="Harsh Sharma" src="art/header-light.png">
+</picture>
 
 ## About Me
 
