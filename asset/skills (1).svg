@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 414" width="1000" height="414" role="img" aria-labelledby="sk-title" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="sk-title">Tech stack</title>
+  <defs>
+    <linearGradient id="sk-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B0916"/><stop offset="1" stop-color="#1A1033"/></linearGradient>
+    <linearGradient id="sk-accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7C3AED"/><stop offset="1" stop-color="#E9D5FF"/></linearGradient>
+    <linearGradient id="sk-panel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A78BFA" stop-opacity="0.16"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0.05"/></linearGradient>
+    <linearGradient id="sk-pill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8B5CF6" stop-opacity="0.55"/><stop offset="1" stop-color="#4C1D95" stop-opacity="0.45"/></linearGradient>
+    <filter id="sk-shadow" x="-20%" y="-30%" width="140%" height="190%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/><feOffset in="b" dy="5" result="o"/>
+      <feFlood flood-color="#000" flood-opacity="0.55"/><feComposite in2="o" operator="in" result="s"/>
+      <feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1000" height="414" rx="18" fill="url(#sk-bg)"/>
+  <rect x="0.5" y="0.5" width="999" height="413" rx="18" fill="none" stroke="#A78BFA" stroke-opacity="0.25"/>
+  <text x="48" y="56" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-style="italic" font-weight="700" fill="#F5F3FF">Tech stack</text>
+  <rect x="48" y="66" width="120" height="3" rx="1.5" fill="url(#sk-accent)"/>
+  <rect x="32" y="96" width="936" height="64" rx="14" fill="url(#sk-panel)" stroke="#A78BFA" stroke-opacity="0.22" filter="url(#sk-shadow)"/>
+  <text x="56" y="134" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="3" fill="#A78BFA">LANGUAGES</text>
+  <g filter="url(#sk-shadow)">
+    <rect x="230" y="108" width="122" height="40" rx="20" fill="url(#sk-pill)" stroke="#C4B5FD" stroke-opacity="0.6"/>
+    <path d="M246 111.5H336" stroke="#fff" stroke-opacity="0.35" stroke-linecap="round"/>
+    <text x="291.0" y="133" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" fill="#F5F3FF">JavaScript</text>
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.0s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="4s" begin="0.0s" repeatCount="indefinite"/>
+  </g>
+  <g filter="url(#sk-shadow)">
+    <rect x="366" y="108" width="86" height="40" rx="20" fill="url(#sk-pill)" stroke="#C4B5FD" stroke-opacity="0.6"/>
+    <path d="M382 111.5H436" stroke="#fff" stroke-opacity="0.35" stroke-linecap="round"/>
+    <text x="409.0" y="133" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" fill="#F5F3FF">Python</text>
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.15s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="5s" begin="0.15s" repeatCount="indefinite"/>
+  </g>
+  <g filter="url(#sk-shadow)">
+    <rect x="466" y="108" width="68" height="40" rx="20" fill="url(#sk-pill)" stroke="#C4B5FD" stroke-opacity="0.6"/>
+    <path d="M482 111.5H518" stroke="#fff" stroke-opacity="0.35" stroke-linecap="round"/>
+    <text x="500.0" y="133" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" fill="#F5F3FF">HTML</text>
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.3s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="6s" begin="0.3s" repeatCount="indefinite"/>
+  </g>
+  <g filter="url(#sk-shadow)">
+    <rect x="548" y="108" width="59" height="40" rx="20" fill="url(#sk-pill)" stroke="#C4B5FD" stroke-opacity="0.6"/>
+    <path d="M564 111.5H591" stroke="#fff" stroke-opacity="0.35" stroke-linecap="round"/>
+    <text x="577.5" y="133" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" fill="#F5F3FF">CSS</text>
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.45s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="4s" begin="0.45s" repeatCount="indefinite"/>
+  </g>
+  <rect x="32" y="172" width="936" height="64" rx="14" fill="url(#sk-panel)" stroke="#A78BFA" stroke-opacity="0.22" filter="url(#sk-shadow)"/>
+  <text x="56" y="210" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="3" fill="#A78BFA">FRONTEND</text>
+  <g filter="url(#sk-shadow)">
+    <rect x="230" y="184" width="77" height="40" rx="20" fill="url(#sk-pill)" stroke="#C4B5FD" stroke-opacity="0.6"/>
+    <path d="M246 187.5H291" stroke="#fff" stroke-opacity="0.35" stroke-linecap="round"/>
+    <text x="268.5" y="209" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" fill="#F5F3FF">React</text>
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.6s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="5s" begin="0.6s" repeatCount="indefinite"/>
+  </g>
+  <g filter="url(#sk-shadow)">
+    <rect x="321" y="184" width="68" height="40" rx="20" fill="url(#sk-pill)" stroke="#C4B5FD" stroke-opacity="0.6"/>
+    <path d="M337 187.5H373" stroke="#fff" stroke-opacity="0.35" stroke-linecap="round"/>
+    <text x="355.0" y="209" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" fill="#F5F3FF">Vite</text>
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.75s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="6s" begin="0.75s" repeatCount="indefinite"/>
+  </g>
+  <rect x="32" y="248" width="936" height="64" rx="14" fill="url(#sk-panel)" stroke="#A78BFA" stroke-opacity="0.22" filter="url(#sk-shadow)"/>
+  <text x="56" y="286" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="3" fill="#A78BFA">BACKEND</text>
+  <g filter="url(#sk-shadow)">
+    <rect x="230" y="260" width="95" height="40" rx="20" fill="url(#sk-pill)" stroke="#C4B5FD" stroke-opacity="0.6"/>
+    <path d="M246 263.5H309" stroke="#fff" stroke-opacity="0.35" stroke-linecap="round"/>
+    <text x="277.5" y="285" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" fill="#F5F3FF">Node.js</text>
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="0.9s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="4s" begin="0.9s" repeatCount="indefinite"/>
+  </g>
+  <g filter="url(#sk-shadow)">
+    <rect x="339" y="260" width="95" height="40" rx="20" fill="url(#sk-pill)" stroke="#C4B5FD" stroke-opacity="0.6"/>
+    <path d="M355 263.5H418" stroke="#fff" stroke-opacity="0.35" stroke-linecap="round"/>
+    <text x="386.5" y="285" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" fill="#F5F3FF">Express</text>
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="1.05s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="5s" begin="1.05s" repeatCount="indefinite"/>
+  </g>
+  <rect x="32" y="324" width="936" height="64" rx="14" fill="url(#sk-panel)" stroke="#A78BFA" stroke-opacity="0.22" filter="url(#sk-shadow)"/>
+  <text x="56" y="362" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="3" fill="#A78BFA">DATABASES</text>
+  <g filter="url(#sk-shadow)">
+    <rect x="230" y="336" width="95" height="40" rx="20" fill="url(#sk-pill)" stroke="#C4B5FD" stroke-opacity="0.6"/>
+    <path d="M246 339.5H309" stroke="#fff" stroke-opacity="0.35" stroke-linecap="round"/>
+    <text x="277.5" y="361" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" fill="#F5F3FF">MongoDB</text>
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="1.2s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="6s" begin="1.2s" repeatCount="indefinite"/>
+  </g>
+  <g filter="url(#sk-shadow)">
+    <rect x="339" y="336" width="122" height="40" rx="20" fill="url(#sk-pill)" stroke="#C4B5FD" stroke-opacity="0.6"/>
+    <path d="M355 339.5H445" stroke="#fff" stroke-opacity="0.35" stroke-linecap="round"/>
+    <text x="400.0" y="361" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" fill="#F5F3FF">PostgreSQL</text>
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="1.35s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="4s" begin="1.35s" repeatCount="indefinite"/>
+  </g>
+  <g filter="url(#sk-shadow)">
+    <rect x="475" y="336" width="194" height="40" rx="20" fill="url(#sk-pill)" stroke="#C4B5FD" stroke-opacity="0.6"/>
+    <path d="M491 339.5H653" stroke="#fff" stroke-opacity="0.35" stroke-linecap="round"/>
+    <text x="572.0" y="361" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="15" fill="#F5F3FF">Firebase Firestore</text>
+    <animate attributeName="opacity" values="0;1" dur="0.6s" begin="1.5s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="5s" begin="1.5s" repeatCount="indefinite"/>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpmOWZjZjI3Ny05ODU0LTQzMDgtYTA3OS1jYjk0MzdjNWI5MDkAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaPQxvKJqV95aVJUyA86Vf9EAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDphNDFiYjc0OS1hNjcyLTQ4YTYtOWUzZi0yNjY2M2U1YWQ2YTJscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNox3/gLZGFSXz027XpjFRCDwAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggcvTXYiHqai+AZGOu5GMwvBIwbZNxFeDweNoJ2/M2D1SkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaIIEuxnVbrfVzWB5zhjToCAAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIH0kxS//JR41Gfgjx3/air0HMIx3WrXRQCRTa657lgdiZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSU3Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmY5ZmNmMjc3LTk4NTQtNDMwOC1hMDc5LWNiOTQzN2M1YjkwOS9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjc1OTc5ZDhiLTAxODEtNGUwYy05ZDY4LTY1MTQzMjkzMDRkOHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBy9NdiIepqL4BkY67kYzC8EjBtk3EV4PB42gnb8zYPVKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggUhFE0bnPC/wcLEYY0Y3/Q1DIhIFlW5w2AhvFLstic0CiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggOM1PiQP7eelmvSObmwyRTqywot/m5Vpvqbh6EDOqGKl0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQGWlT0RNykO1R2DHypvccEQBWbb4Pvw58Syo4cmhOTLE38ZWua8TzvA+MdVOBMe3gpaEa1eWNJ4lLHya+3tPRp4=</c2pa:manifest></metadata></svg>
