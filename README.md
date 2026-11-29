@@ -1,7 +1,7 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="art/header-dark.png">
-  <img alt="Harsh Sharma" src="art/header-light.png">
-</picture>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:00C6FF&height=200&section=header&text=Harsh%20Sharma&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Build%20%7C%20Learn%20%7C%20Innovate&descAlignY=60&descSize=18" width="100%" alt="Harsh Sharma header banner" />
+</p>
 
 ## About Me
 
@@ -23,3 +23,7 @@ const skills = {
     databases: ["MongoDB", "PostgreSQL", "Firebase Firestore"]
 };
 ```
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:7F00FF&height=120&section=footer" width="100%" alt="Harsh Sharma footer banner" />
+</p>
