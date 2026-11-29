@@ -1,8 +1,6 @@
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harshsharma20283-cpu/harshsharma20283-cpu/main/art/header-dark%5B1%5D.png">
-  <img alt="Harsh Sharma GitHub Banner" src="https://raw.githubusercontent.com/harshsharma20283-cpu/harshsharma20283-cpu/main/art/header-dark%5B1%5D.png" width="100%">
-</picture>
+<p align="center">
+  <img src="assets/hero.svg" alt="Harsh Sharma, Full Stack Developer" width="100%">
+</p>
 
 ## About Me
 
@@ -16,11 +14,6 @@ const harsh = {
 
 ## Skills
 
-```javascript
-const skills = {
-    languages: ["JavaScript", "Python", "HTML", "CSS"],
-    frontend: ["React", "Vite"],
-    backend: ["Node.js", "Express"],
-    databases: ["MongoDB", "PostgreSQL", "Firebase Firestore"]
-};
-```
+<p align="center">
+  <img src="assets/skills.svg" alt="Tech stack. Languages: JavaScript, Python, HTML, CSS. Frontend: React, Vite. Backend: Node.js, Express. Databases: MongoDB, PostgreSQL, Firebase Firestore." width="100%">
+</p>
