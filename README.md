@@ -4,13 +4,9 @@
 
 ## About Me
 
-```javascript
-const harsh = {
-    name: "Harsh Sharma",
-    role: "Full Stack Developer",
-    education: "B.Tech CSE @ SKIT Jaipur"
-};
-```
+<p align="center">
+  <img src="assets/about.svg" alt="About Harsh Sharma. Name: Harsh Sharma. Role: Full Stack Developer. Education: B.Tech CSE at SKIT Jaipur." width="100%">
+</p>
 
 ## Skills
 
