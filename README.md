@@ -1,5 +1,9 @@
 
 <p align="center">
+  <img src="art/header-dark[1].png" alt="Harsh Sharma GitHub Banner" width="100%">
+</p>
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F00FF,100:00C6FF&height=200&section=header&text=Harsh%20Sharma&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Build%20%7C%20Learn%20%7C%20Innovate&descAlignY=60&descSize=18" width="100%" alt="Harsh Sharma header banner" />
 </p>
 
