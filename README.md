@@ -1,16 +1,25 @@
-## Hi there 👋
+<h1 align="center">Hi, I'm Harsh Sharma 👋</h1>
 
-<!--
-**harshsharma20283-cpu/harshsharma20283-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```javascript
+const harsh = {
+    name: "Harsh Sharma",
+    role: "Full Stack Developer",
+    education: "B.Tech CSE @ SKIT Jaipur",
+   
+};
+```
+
+## Skills
+
+```javascript
+const skills = {
+    languages: ["JavaScript", "Python", "HTML", "CSS"],
+    frontend: ["React", "Vite"],
+    backend: ["Node.js", "Express"],
+    databases: ["MongoDB", "PostgreSQL", "Firebase Firestore"]
+};
+```
